@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+*.o
+*.ko
+*.cmd
+*.mod
+*.mod.c
+*.d
+*.a
+
+# Editor / OS files
+*.swp
+*.swo
+*~
+.DS_Store
