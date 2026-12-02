@@ -1,0 +1,14 @@
+Bundled Components
+==================
+
+This repository (qca-ssdk-shell-guide) bundles the following upstream
+source components under the same permissive (ISC) license:
+
+  1. ssdk-shell  - the Qualcomm SSDK user-space interactive shell (ssdk_sh)
+                   upstream: https://git.codelinaro.org/clo/qsdk/oss/ssdk-shell
+  2. qca-ssdk     - the Qualcomm in-kernel switch driver
+                   upstream: https://github.com/openwrt/qca-ssdk
+
+The tri-lingual documentation under README* and docs/ is provided as a
+reference guide for the above software. All trademarks belong to their
+respective owners.

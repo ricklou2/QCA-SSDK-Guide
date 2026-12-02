@@ -46,7 +46,8 @@ qca-ssdk-shell-guide/
 ├── source/
 │   ├── ssdk-shell/    # the ssdk_sh user-space shell source
 │   └── qca-ssdk/      # the in-kernel switch driver source
-└── LICENSE
+├── LICENSE
+└── NOTICE
 ```
 
 ## Quick Start
